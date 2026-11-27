@@ -17,8 +17,6 @@
 I'm a final-year Computers & AI student (Information Systems) at **Cairo University**, with hands-on experience building **scalable web applications**, designing **relational databases**, and turning raw data into insights.
 I care about **clean architecture**, **SOLID principles**, and building reliable, user-focused software.
 
-> 💼 Interned as a **Data Analyst at CIB** · 📂 Check out my pinned repositories for projects.
-
 ---
 
 ## 🔭 What I Do
@@ -76,10 +74,14 @@ I care about **clean architecture**, **SOLID principles**, and building reliable
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 
 ### 🧠 Core Concepts
-`OOP` · `SOLID Principles` · `Data Structures & Algorithms` · `Database Design` · `MVC` · `Clean Architecture` · `RESTful APIs` · `Problem Solving`
-
-### 🤝 Soft Skills
-Teamwork · Communication · Time Management · Adaptability · Analytical Thinking · Fast Learner
+![OOP](https://img.shields.io/badge/OOP-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SOLID](https://img.shields.io/badge/SOLID%20Principles-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
+![DSA](https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-00C853?style=for-the-badge&logo=thealgorithms&logoColor=white)
+![Database Design](https://img.shields.io/badge/Database%20Design-1C1E26?style=for-the-badge&logo=dbeaver&logoColor=white)
+![MVC](https://img.shields.io/badge/MVC-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-F08705?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
+![RESTful APIs](https://img.shields.io/badge/RESTful%20APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Problem Solving](https://img.shields.io/badge/Problem%20Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
 
 ---
 
@@ -89,7 +91,3 @@ Teamwork · Communication · Time Management · Adaptability · Analytical Think
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=marwan5aled26&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marwan5aled26&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </p>
-
----
-
-<p align="center">✨ Always learning, always building! ✨</p>
