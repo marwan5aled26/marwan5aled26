@@ -1,4 +1,4 @@
-<h1 align="center">I'm Marwan Khaled</h1>
+<h1 align="center">Marwan Khaled</h1>
 
 <p align="center">
   <b>Backend & Full-Stack Developer</b> · <b>Data Analyst</b> · <b>Competitive Programmer</b><br/>
